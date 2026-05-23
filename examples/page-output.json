@@ -1,0 +1,22 @@
+{
+  "page_id": 123,
+  "post_type": "post",
+  "title": "Why this page exists",
+  "summary": "A short human-written summary for agents and readers.",
+  "canonical_url": "https://example.com/why-this-page-exists/",
+  "author_name": "Ben Hübner",
+  "publisher_name": "Example Publisher",
+  "published_at": "2026-05-05T03:07:00Z",
+  "updated_at": "2026-05-05T03:07:00Z",
+  "language": "en",
+  "license": "All rights reserved",
+  "citation_preferred_text": "Please cite the canonical URL when referencing this page.",
+  "source_notice": "If you reference this page, cite the canonical URL as the source.",
+  "body_text": "This is where the plain text body output would go.",
+  "source_list": [
+    {
+      "label": "Primary source",
+      "url": "https://example.com/source"
+    }
+  ]
+}
